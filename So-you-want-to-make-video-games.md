@@ -6,7 +6,7 @@ I also want **you** to learn how to make video games!! Because you don't need a 
 
 This wiki contains bits and pieces of information I’ve come across during my Gamedev years. Everything’s neatly mapped into five six sections:
 
-1. Which engine should you use?
+1. [Which engine should you use?](https://github.com/PerdeT/So-you-want-to-make-video-games/wiki/1.-Which-engine-should-I-use%3F)
 2. Game Design
 3. Game Programming, general
 4. Graphics, audio, music
