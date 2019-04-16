@@ -1,8 +1,10 @@
 ## Here’s all the resources you’re gonna need
 
-Hi! I'm [Oggborbis] (https://twitter.com/oggborbis), I do [video games](https://borbware.itch.io/) and [music](https://soundcloud.com/oggborbis), at least after I've finished my master's thesis in physics.
+Hi! I'm [Borb](https://twitter.com/oggborbis), I make [video games](https://borbware.itch.io/) and [music](https://soundcloud.com/oggborbis), at least after I've finished my master's.
 
-This wiki contains bits and pieces of information I’ve come across during my Gamedev years. Everything’s neatly mapped into five sections:
+I also want **you** to learn how to make video games!! Because you don't need a master's thesis for that!!
+
+This wiki contains bits and pieces of information I’ve come across during my Gamedev years. Everything’s neatly mapped into five six sections:
 
 1. Which engine should you use?
 2. Game Design
