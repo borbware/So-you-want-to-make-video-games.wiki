@@ -1,3 +1,5 @@
+# So you want to make video games?
+
 ## Here’s all the resources you’re gonna need
 
 Hi! I'm [Borb](https://twitter.com/oggborbis), I make [video games](https://borbware.itch.io/) and [music](https://soundcloud.com/oggborbis), at least after I've finished my master's.
