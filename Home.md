@@ -1,4 +1,4 @@
-# So you want to make video games?
+# So you want to make video games
 
 ## Here’s all the resources you’re gonna need
 
@@ -10,6 +10,6 @@ This wiki contains bits and pieces of information I’ve come across during my G
 
 1. [Which engine should I use?](https://github.com/PerdeT/So-you-want-to-make-video-games/wiki/Which-engine-should-I-use%3F)
 2. Game Design
-3. Game Programming, general
-4. Graphics, audio, music
+3. Game Programming in general
+4. Graphics and audio
 5. [Advanced topics](https://github.com/PerdeT/So-you-want-to-make-video-games/wiki/Advanced-topics)
