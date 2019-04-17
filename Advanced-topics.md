@@ -7,5 +7,8 @@
 
 
 ### Raymarching
-* [Example on Unity and the algorithm](https://www.youtube.com/watch?v=Cp5WWtMoeKg)
+* [Example on Unity and the algorithm](https://www.youtube.com/watch?v=Cp5WWtMoeKg) (Youtube)
 * [Algorithm](http://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
+
+### Poisson disc sampling
+* [A siggraph paper on the subject](https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf)
