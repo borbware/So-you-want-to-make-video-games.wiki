@@ -17,3 +17,6 @@
     * this [bachelor’s thesis](https://www.firespark.de/resources/downloads/implementation%20of%20a%20methode%20for%20hydraulic%20erosion.pdf)
 
 ### Shaders
+
+### fractal physics
+[CodeParade](https://www.youtube.com/channel/UCrv269YwJzuZL3dH5PCgxUw/videos)
