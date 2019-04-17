@@ -1,7 +1,3 @@
-### Sebastian Lague’s Youtube channel:
-* especially the Coding Adventure series is v good
-  * Video on [erosion](https://www.youtube.com/watch?v=eaXk97ujbPQ):	
-  * its sources include this [bachelor’s thesis](https://www.firespark.de/resources/downloads/implementation%20of%20a%20methode%20for%20hydraulic%20erosion.pdf) on the matter!
 
 [Bilinear interpolation](https://en.wikipedia.org/wiki/Bilinear_interpolation), the two-dimensional [lerp](https://en.wikipedia.org/wiki/Linear_interpolation).
 
@@ -16,5 +12,8 @@
 ### Pathfinding
 
 ### Terrain generation
+  * Video on [erosion](https://www.youtube.com/watch?v=eaXk97ujbPQ)
+    * (tbh Sebastian Lague has an educative Youtube channel in general)
+  * its sources include this [bachelor’s thesis](https://www.firespark.de/resources/downloads/implementation%20of%20a%20methode%20for%20hydraulic%20erosion.pdf) on the matter!
 
 ### Shaders
