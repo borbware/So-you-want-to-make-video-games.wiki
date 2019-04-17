@@ -14,6 +14,6 @@
 ### Terrain generation
   * Video on [erosion](https://www.youtube.com/watch?v=eaXk97ujbPQ)
     * (tbh Sebastian Lague has an educative Youtube channel in general)
-  * its sources include this [bachelor’s thesis](https://www.firespark.de/resources/downloads/implementation%20of%20a%20methode%20for%20hydraulic%20erosion.pdf) on the matter!
+    * this [bachelor’s thesis](https://www.firespark.de/resources/downloads/implementation%20of%20a%20methode%20for%20hydraulic%20erosion.pdf)
 
 ### Shaders
