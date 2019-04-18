@@ -17,6 +17,7 @@ It’s a cute little thing - but also a great tool especially for learning to ma
 ## How to learn?
 * [Learn Lua](http://tylerneylon.com/a/learn-lua/) in 15 minutes, it’s a bit like Python, arrays start from 1 (sorry)
 * I’ve written a [getting started guide](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1:-The-Default-Cart) which is now hosted on the TIC wiki! Go read it!
+  * more parts coming soon tm
 * And read the rest of [TIC wiki](https://github.com/nesbox/TIC-80/wiki)
   * There are [multiple TIC tutorials](https://github.com/nesbox/TIC-80/wiki/tutorials) available!
   * Especially this [vector tutorial](https://github.com/nesbox/TIC-80/wiki/Fun-With-Vectors) which gets you familiar with game maths.
