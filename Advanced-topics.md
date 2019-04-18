@@ -21,6 +21,8 @@
 ### Shaders
 
 ### More reading & watching
+* [Sebastian Lague](https://www.youtube.com/channel/UCmtyQOKKmrMVaKuRXz02jbQ)
+  * Gamedev tutorials, Coding adventures, Unity, raymarching, terrain generation...
 * [CodeParade](https://www.youtube.com/channel/UCrv269YwJzuZL3dH5PCgxUw/videos)
 * [Inigo Quilez](https://www.youtube.com/channel/UCdmAhiG8HQDlz8uyekw4ENw)
   * 3d fractals, shaders
