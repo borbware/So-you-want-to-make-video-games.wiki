@@ -21,8 +21,8 @@
 ### Shaders
 
 ### More reading & watching
-[CodeParade](https://www.youtube.com/channel/UCrv269YwJzuZL3dH5PCgxUw/videos)
-[Inigo Quilez](https://www.youtube.com/channel/UCdmAhiG8HQDlz8uyekw4ENw)
-* 3d fractals, shaders
-[Syntopia](http://blog.hvidtfeldts.net)
-* Generative Art, 3D Fractals, Creative Computing
+* [CodeParade](https://www.youtube.com/channel/UCrv269YwJzuZL3dH5PCgxUw/videos)
+*[Inigo Quilez](https://www.youtube.com/channel/UCdmAhiG8HQDlz8uyekw4ENw)
+  * 3d fractals, shaders
+*[Syntopia](http://blog.hvidtfeldts.net)
+  * Generative Art, 3D Fractals, Creative Computing
