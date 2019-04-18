@@ -2,8 +2,8 @@ Let's begin with rules!!
 
 **Rule 2.** If you're unsure about your artistic abilities,
 
-a)  Don't be
-b)  I once made a game with just circles and it still looked good
+1. Don't be
+2.  I once made a game with just circles and it still looked good
 
 **Rule 2:** higher resolution === art needs *exponentially* more work.
 What i'm saying is that TIC-80's 240x136 resolution is DEFINITELY not
