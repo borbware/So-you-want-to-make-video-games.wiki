@@ -5,9 +5,11 @@
 ### Raymarching
 * [Example on Unity and the algorithm](https://www.youtube.com/watch?v=Cp5WWtMoeKg) (Youtube)
 * [Algorithm](http://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/#the-raymarching-algorithm)
-
-### Poisson disc sampling
 * [A siggraph paper on the subject](https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.pdf)
+* [Distance functions and other useful maths](http://www.iquilezles.org/www/index.htm)
+### Poisson disc sampling
+* [Code snippets](http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-part-i/)
+
 
 ### Pathfinding
 
@@ -18,5 +20,7 @@
 
 ### Shaders
 
-### fractal physics
+### Great youtube channels
 [CodeParade](https://www.youtube.com/channel/UCrv269YwJzuZL3dH5PCgxUw/videos)
+[Inigo Quilez](https://www.youtube.com/channel/UCdmAhiG8HQDlz8uyekw4ENw)
+* 3d fractals, shaders
