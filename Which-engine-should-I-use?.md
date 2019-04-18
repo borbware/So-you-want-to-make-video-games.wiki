@@ -1,5 +1,4 @@
 This is going to get very biased very soon. Mostly because I’m here to teach you - and I’m not proficient with every single game engine out there. There are GREAT options outside my recommendations, but in this section I’m only gonna talk about those ones I’m most familiar with - and which I find best suited for beginners and more experienced folks! So, the recommendations...
-$$x_{1,2} = {-b\pm\sqrt{b^2 - 4ac} \over 2a}.$$
 
 ***
 
@@ -37,7 +36,7 @@ Then my next recommendation is...
 
 So why Godot, instead of all the other, [perhaps more popular](https://80.lv/articles/unity-dominates-game-engine-market/) options?
 
-Well, there are [many reasons](https://medium.com/rock-milk/why-godot-engine-e0d4736d6eb0)! It is designed in a way that all the game elements are modular and able to be infinitely nested (actually, it might be better I just link the Godot’s design philosophy page from Godot docs. They explain it better than I ever could.)
+Well, there are [many reasons](https://medium.com/rock-milk/why-godot-engine-e0d4736d6eb0)! It is designed in a way that all the game elements are modular and able to be infinitely nested (actually, it might be better I just link the Godot’s [design philosophy page](http://docs.godotengine.org/en/3.0/getting_started/step_by_step/godot_design_philosophy.html) from the docs. They explain it better than I ever could.)
 
 Yes, even though it’s open source, it’s a really cohesively-designed engine and has an easy-to-use graphical user interface. I really really would like you to try it out, it also makes a great tool for teamwork!
 
@@ -59,17 +58,17 @@ If you want to use C# with Godot, you have to download the Mono version of Godot
 ***
 
 
-# Love2D
+# [Love2D](https://love2d.org/)
 
 But what if you think Godot’s graphical user interface does too much for you? Would you rather express yourself by code alone?
 
-Then I can point you towards Love2D. It’s not really a game engine, it’s more of a framework, really. That means it’s for people who want to make games quite from scratch but not “coding the actual functions to draw triangles on screen with C“ scratch*. You will get your hands dirty, but you will learn so much more about the “under the hood” stuff of game programming that in the long run it makes your understanding deeper - this helps even if, or rather ESPECIALLY if you’d eventually switch to Godot or other GUI-based engines!
+Then I can point you towards Love2D. It’s not really a game engine, but more of a framework, really. That means it’s for people who want to make games from scratch but not "spend hours writing a function to draw a triangle on screen" scratch. You will get your hands dirty, and you'll learn under the hood game programming stuffs so that your understanding becomes deeper than with ready-to-wear engines - this helps even if, or rather ESPECIALLY if you realise you'd rather switch to Unity or other gui-based engines!
 
 ## How to learn it?
-* As with TIC-80, learn Lua in 15 minutes
-* All important stuff is found on Love2D wiki.
-* Sheepolution has a GREAT love2d tutorial website! There are written and video versions available.
-* Harvard's video series on game programming with Love2d, i literally just this week found out this exists and it’s awesome.
+* As with TIC-80, [learn Lua in 15 minutes](http://tylerneylon.com/a/learn-lua/)
+* All important stuff is found on the [Love2D wiki](https://love2d.org/wiki/Main_Page).
+* Sheepolution has a great step-by-step [tutorial website](http://sheepolution.com/learn)! There are two versions; written and video.
+* [Harvard's video series on game programming](https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh) with Love2D, i literally just this week found out this exists and it’s awesome.
 * Join the Love2D discord!
 
 
