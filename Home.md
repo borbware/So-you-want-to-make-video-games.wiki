@@ -13,4 +13,4 @@ This wiki contains bits and pieces of information I’ve come across during my g
 3. [Game programming](Game-programming)
 4. [Graphics](Graphics)
 5. [Audio](Audio)
-6. [Advanced topics](Advanced-topics)
+6. [Advanced topics](Advanced-topics) (Warning! Contains maths)
