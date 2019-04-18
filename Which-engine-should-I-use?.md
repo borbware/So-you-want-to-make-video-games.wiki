@@ -12,7 +12,7 @@ What it really means is that with a fantasy console, you can make games that loo
 
 
 
-It’s a cute little thing - but also a great tool especially for learning to make games! I seriously recommend this, because in my experience it’s a _delight_ to make games with it. With TIC-80, you get to the meat of the game development process very quickly. **Also, if you have never programmed before, it is a great tool for learning programming, too.** It has a built-in code editor, sprite editor, map editor, sound effect editor and music editor! It has it all! No other tools needed! Let’s go!
+It’s a cute little thing - but also a great tool especially for learning game development! I seriously recommend this for everyone, because in my experience it's just a _delight_ to make games with it. You know how by just opening a generalist kitchen sink software can overwhelm you? Well, TIC-80 takes the opposite route - by limiting options, you don't have to spend time making decisions, and you get to the meat of the game development process very quickly. **Also, if you have never programmed before, it is a great tool for learning programming, too.** It has a built-in code editor, sprite editor, map editor, sound effect editor and music editor! It has it all! No other tools needed! Let's go!
 
 ## How to learn?
 * [Learn Lua](http://tylerneylon.com/a/learn-lua/) in 15 minutes, it’s a bit like Python, arrays start from 1 (sorry)
