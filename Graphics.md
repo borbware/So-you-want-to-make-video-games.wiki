@@ -5,7 +5,7 @@ Let's begin with rules!!
 1. Don't be
 2.  I once made a game with just circles and it still looked good
 
-**Rule 2:** higher resolution === art needs *exponentially* more work.
+**Rule 2:** higher resolution means that art needs *exponentially* more work.
 What i'm saying is that a resolution of 240x136 is DEFINITELY not
 too low
 
