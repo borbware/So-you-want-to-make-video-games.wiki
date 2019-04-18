@@ -2,7 +2,7 @@
 
 ## Here’s all the resources you’re gonna need
 
-This wiki contains bits and pieces of information I’ve come across during my gamedev years. Everything’s neatly mapped into six sections (might change this soon, though):
+This wiki contains bits and pieces of information [I](https://twitter.com/oggborbis)’ve come across during my gamedev years. Everything’s neatly mapped into six sections (might change this soon, though):
 
 1. [Which engine should I use?](Which-engine-should-I-use%3F)
 2. [Game design](Game-design)
