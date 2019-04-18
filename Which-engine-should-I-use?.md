@@ -75,16 +75,28 @@ Then I can point you towards Love2D. It’s not really a game engine, but more o
 ***
 
 
-An oft-forgotten option is to make your own engine. It’s definitely not for the faint of the heart, but you will learn much, much more about video game programming along the way. I’m not an expert on the subject, but if this option intrigues you, i suggest you to consider
+In this age of Unities and Unreals and whatnot, you might easily forgot that it is a viable option to \*gasp\* _make your own engine_. It’s definitely not for the faint of the heart, but you will learn much, much more about video game programming along the way. I’m not an expert on the subject, but if this option intrigues you, i suggest you to consider
 
 # SDL2
 
-and C++ to make your own engine! SDL is a cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D. 
+SDL2 uses C++ and is a [cross-platform development
+library designed to provide low level access to audio, keyboard, mouse,
+joystick, and graphics hardware via OpenGL and
+Direct3D](https://www.libsdl.org/).
 
-## How to learn it? (WIP...)	
-* Lazyfoo’s tutorial website (don’t let the looks deceive: Last Updated 8/19/18 )
-* This tutorial teaches you SDL basics and setting it up on Windows.
-* C++ cheat sheet
+##How to learn it? (WIP\...)
+
+*   Lazyfoo's [tutorial
+    * website](http://lazyfoo.net/tutorials/SDL/) (don't
+    * let the looks deceive: **Last Updated 8/19/18** )
+
+*   [This
+    * tutorial](https://caveofprogramming.com/guest-posts/creating-a-window-with-sdl.html)
+    * teaches you SDL basics and [setting it
+    * up](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html)
+    * on Windows.
+
+*   [C++ cheat sheet](https://imgur.com/gallery/TA8tFvo)
 
 ***
 
@@ -96,7 +108,9 @@ Of course, you might already have decided to use Unity. I won’t judge, it’s 
 
 On the surface it might seem that Unity’s also quite become a common language for game developers: most jam games are made with Unity, most game making tutorials are for Unity, etc, etc. And this might give you an impression that Unity is the OBVIOUS choice to start from!
 
-Well, I don’t think it’s necessarily a good idea. (And I’m not alone!) As stated in the post behind the link, most Unity tutorials are shallow and don’t really teach you to understand Unity: they are mostly cookbooks in a fashion of do-this-and-this-will-happen. And it won’t help in the long run! I believe that in order to truly understand the underlying game development principles, it’s better to first make games with frameworks that don’t “get in the way” as much as Unity might do. In other words,
+
+Well, I don't think it's necessarily a good idea. (And [I'm not
+alone!](https://www.reddit.com/r/gamedev/comments/9c9qln/unpopular_opinion_unityunreal_are_not/)) As stated in the post behind the link, most Unity tutorials are shallow and don’t really teach you to understand Unity: they are mostly cookbooks in a fashion of do-this-and-this-will-happen. And it won’t help in the long run! I believe that in order to truly understand the underlying game development principles, it’s better to first make games with frameworks that don’t “get in the way” as much as Unity might do. In other words,
 
 Unity shouldn’t be your first choice.
 
@@ -117,13 +131,31 @@ That’s why I’d recommend you to start with either TIC-80, Löve or Godot.
 BUT if you still want to use Unity, i’m glad to help you with it - I’ve also made some games with it!
 
 ## How to learn it?
-* It’s good to start by looking at the Manual.
-* Unity's own tutorials are more or less okay, try to shy away from the ones that advertise themselves as “no coding needed” - it’s better to learn code right away, because you WILL have to learn it, sooner or later.
-* Makin’ stuff look good on Unity is good when you want to start making, well, good-looking stuff… on… unity…
-* [Sebastian Lague's Unity tutorials](https://www.youtube.com/user/Cercopithecan) (YouTube)
-* A portal clone video tutorial
-* Join literally any of gamedev discord communities, there will be unity users present
 
+*  [Here's](https://drive.google.com/open?id=1Jcp18_jsN8bYIAtiiw8dPvQogXjxEHjP)
+    * a Buutti-approved Unity tutorial! It's done for Buutcamp 2017, but
+    * it's definitely still valid today.
+
+*  It's good to start by looking at the
+    * [Manual](https://docs.unity3d.com/Manual/index.html).
+
+*  [Unity\'s own
+    * tutorials](https://unity3d.com/learn/tutorials) are
+    * more or less okay, try to shy away from the ones that advertise
+    * themselves as "no coding needed" *it's better to learn code right
+    * away, because you WILL have to learn it, sooner or later.
+
+*  [Makin' stuff look good on
+    * Unity](https://www.youtube.com/channel/UCEklP9iLcpExB8vp_fWQseg)
+    * is good when you want to start making, well, good-looking stuff...
+    * on... unity...
+
+*  [A portal
+    * clone](https://www.youtube.com/watch?v=6twjdQJ1uSU&list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh&index=11)
+    * video tutorial
+
+*  Join literally any of gamedev discord communities, there will be
+    * unity users present
 
 ***
 
@@ -137,4 +169,4 @@ This isn’t the whole story. The answer to “What is the optimal engine for me
 * For small puzzles -> Puzzlescript!
 * For very small adventures -> Bitsy is a very easy-to-use tool!
 * Want to make a JRPG? -> RPG Maker still exists!
-* There’s also romhacking…
+* There’s also romhacking and level editing 
