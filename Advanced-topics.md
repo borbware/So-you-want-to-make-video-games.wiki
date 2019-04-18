@@ -25,5 +25,7 @@
 * [CodeParade](https://www.youtube.com/channel/UCrv269YwJzuZL3dH5PCgxUw/videos)
 * [Inigo Quilez](https://www.youtube.com/channel/UCdmAhiG8HQDlz8uyekw4ENw)
   * 3d fractals, shaders
+* [Bisqwit](https://www.youtube.com/user/Bisqwit)
+  * Building stuff from scratch (engines, emulators, raytracing...)
 * [Syntopia](http://blog.hvidtfeldts.net)
   * Generative Art, 3D Fractals, Creative Computing
