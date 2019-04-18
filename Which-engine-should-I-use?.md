@@ -1,5 +1,5 @@
 This is going to get very biased very soon. Mostly because I’m here to teach you - and I’m not proficient with every single game engine out there. There are GREAT options outside my recommendations, but in this section I’m only gonna talk about those ones I’m most familiar with - and which I find best suited for beginners and more experienced folks! So, the recommendations...
-
+$$x_{1,2} = {-b\pm\sqrt{b^2 - 4ac} \over 2a}.$$
 
 ***
 
