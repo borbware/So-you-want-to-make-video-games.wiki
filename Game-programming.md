@@ -21,11 +21,8 @@ more universal, best practices kind of stuff.
     [Game Programming
     Patterns](http://gameprogrammingpatterns.com/contents.html)
     is a GEM.
-*  Game programming includes simulating physical systems *this free
-    e-book [Nature of
-    Code](https://natureofcode.com/book/) that uses
-    Processing.js teaches you how to express physical phenomena with
-    code!
+*  one of the best aspects of game programming is _simulating dynamic physical systems_ - this free
+    e-book [Nature of Code](https://natureofcode.com/book/) teaches you with how to express physical phenomena with Processing.js!
 *  Last but not least: This
     [awesome](https://github.com/sindresorhus/awesome)
     list on Github contains material on every single programming topic
