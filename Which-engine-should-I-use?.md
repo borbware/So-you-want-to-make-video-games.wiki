@@ -84,18 +84,10 @@ library designed to provide low level access to audio, keyboard, mouse,
 joystick, and graphics hardware via OpenGL and
 Direct3D](https://www.libsdl.org/).
 
-##How to learn it? (WIP\...)
+##How to learn it? (WIP...)
 
-*   Lazyfoo's [tutorial
-    * website](http://lazyfoo.net/tutorials/SDL/) (don't
-    * let the looks deceive: **Last Updated 8/19/18** )
-
-*   [This
-    * tutorial](https://caveofprogramming.com/guest-posts/creating-a-window-with-sdl.html)
-    * teaches you SDL basics and [setting it
-    * up](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html)
-    * on Windows.
-
+*   Lazyfoo's [tutorial website](http://lazyfoo.net/tutorials/SDL/) (don't let the looks deceive: **Last Updated 8/19/18** )
+*   [This tutorial](https://caveofprogramming.com/guest-posts/creating-a-window-with-sdl.html) teaches you SDL basics and [setting it up](https://www.caveofprogramming.com/c-for-complete-beginners/setting-up-sdl-windows.html) on Windows.
 *   [C++ cheat sheet](https://imgur.com/gallery/TA8tFvo)
 
 ***
@@ -132,30 +124,17 @@ BUT if you still want to use Unity, i’m glad to help you with it - I’ve also
 
 ## How to learn it?
 
-*  [Here's](https://drive.google.com/open?id=1Jcp18_jsN8bYIAtiiw8dPvQogXjxEHjP)
-    * a Buutti-approved Unity tutorial! It's done for Buutcamp 2017, but
-    * it's definitely still valid today.
+*  [Here's](https://drive.google.com/open?id=1Jcp18_jsN8bYIAtiiw8dPvQogXjxEHjP) a Buutti-approved Unity tutorial! It's done for Buutcamp 2017, but it's definitely still valid today.
 
-*  It's good to start by looking at the
-    * [Manual](https://docs.unity3d.com/Manual/index.html).
+*  It's good to start by looking at the [Manual](https://docs.unity3d.com/Manual/index.html).
 
-*  [Unity\'s own
-    * tutorials](https://unity3d.com/learn/tutorials) are
-    * more or less okay, try to shy away from the ones that advertise
-    * themselves as "no coding needed" *it's better to learn code right
-    * away, because you WILL have to learn it, sooner or later.
+*  [Unity\'s own tutorials](https://unity3d.com/learn/tutorials) are more or less okay, try to shy away from the ones that advertise themselves as "no coding needed" *it's better to learn code right away, because you WILL have to learn it, sooner or later.
 
-*  [Makin' stuff look good on
-    * Unity](https://www.youtube.com/channel/UCEklP9iLcpExB8vp_fWQseg)
-    * is good when you want to start making, well, good-looking stuff...
-    * on... unity...
+*  [Makin' stuff look good on Unity](https://www.youtube.com/channel/UCEklP9iLcpExB8vp_fWQseg)  is good when you want to start making, well, good-looking stuff...  on... unity...
 
-*  [A portal
-    * clone](https://www.youtube.com/watch?v=6twjdQJ1uSU&list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh&index=11)
-    * video tutorial
+*  [A portal clone](https://www.youtube.com/watch?v=6twjdQJ1uSU&list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh&index=11) video tutorial
 
-*  Join literally any of gamedev discord communities, there will be
-    * unity users present
+*  Join literally any of gamedev discord communities, there will be unity users present
 
 ***
 
