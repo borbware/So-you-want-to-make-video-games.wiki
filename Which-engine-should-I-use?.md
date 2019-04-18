@@ -1,7 +1,8 @@
-This is going to get very biased very soon. Mostly because I’m here to teach you - and I’m not proficient with every single game engine out there. There are GREAT options outside my recommendations, but in this section I’m only gonna talk about those ones I’m most familiar with - and which I find best suited for beginners and more experienced folks! So, the recommendations...
+A fair warning - this is going to get very biased very soon. Also, I'm certainly not proficient with every single game engine out there. There are many great options outside my recommendations, but I'm only gonna talk about those ones I'm most familiar with (and I'm stretching even there) I also try to communicate which engines I find best suited for beginners and which for more experienced folks.
+
+So, the recommendations...
 
 ***
-
 
 # [TIC-80](https://tic.computer/)
 
