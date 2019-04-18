@@ -2,7 +2,7 @@
 
 ## Here’s all the resources you’re gonna need
 
-I'm [Borb](https://twitter.com/oggborbis)! I make [video games](https://borbware.itch.io/) and sometimes [video gamey music](https://soundcloud.com/oggborbis) (at least after I've finished with my master's).
+I'm [Borb](https://twitter.com/oggborbis)! I make [video games](https://borbware.itch.io/) and sometimes [video gamey music](https://soundcloud.com/oggborbis) , or at least would if I had already finished my master's thesis...
 
 Even more importantly, I also want **you** to learn how to make video games!! Because apparently, you don't need a master's thesis for that!!
 
