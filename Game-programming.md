@@ -11,6 +11,7 @@ more universal, best practices kind of stuff.
     many game engines!
 *  Remember: Game programming is mostly just bodging things together! Don't spend too much time trying to do things "the right way" - there isn't one.
 *  The other 50% is [Vector maths](https://github.com/nesbox/TIC-80/wiki/Fun-With-Vectors)
+  *  Speaking of vector maths.... if you're unfamiliar with vectors and matrices, [this 4-parter](https://www.codeproject.com/Articles/1029858/Making-a-D-Physics-Engine-The-Math) is a good place to learn maths relevant for 2D game programming. (And it's easier to start with 2D before jumping into the 3D world.)
 *  GDC (Game Developers Conference) has many of past talks
     [online](https://www.youtube.com/channel/UC0JB7TSe49lg56u6qH8y_MQ),
     it's a mix of video game postmortems, game design, technical stuff
