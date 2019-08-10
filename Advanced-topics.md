@@ -14,6 +14,9 @@
 ### Pathfinding
 
 ### Terrain generation
+  * [Sean Murray's talk on No Man's Sky terrain gen](https://www.youtube.com/watch?v=C9RyEiEzMiU)
+  * [Analytical derivative terrain generation](http://www.iquilezles.org/www/articles/morenoise/morenoise.htm)
+
   * Video on [erosion](https://www.youtube.com/watch?v=eaXk97ujbPQ)
     * for a more deep dive, read this [bachelor’s thesis](https://www.firespark.de/resources/downloads/implementation%20of%20a%20methode%20for%20hydraulic%20erosion.pdf)
 
@@ -29,3 +32,5 @@
   * Building stuff from scratch (engines, emulators, raytracing...)
 * [Syntopia](http://blog.hvidtfeldts.net)
   * Generative Art, 3D Fractals, Creative Computing
+* [Inigo Quilez' Computer graphics articles](http://www.iquilezles.org/www/index.htm)
+* [Gilian De Carpentier: CGame Graphics, physics and AI](http://www.decarpentier.nl/)
